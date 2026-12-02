@@ -364,7 +364,7 @@ public class ConfluenceConverter implements ConfluenceFilterReferenceConverter
         return new EntityReference(name, type, parent);
     }
 
-    private EntityReference fromSpaceKey(String ciSpaceKey)
+    EntityReference fromSpaceKey(String ciSpaceKey)
     {
         String space = ensureNonEmptySpaceKey(ciSpaceKey);
         ConfluenceXMLPackage confluencePackage = context.getConfluencePackage();

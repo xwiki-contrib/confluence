@@ -325,7 +325,7 @@ Type your task here. Use "@" to assign a user and "~/~/" to select a due date.
             <wikiObjectProperty name="visibilityRestrictions" value="Composed.Root.TestSpace"/>
           </wikiObject>
         </wikiDocument>
-        <wikiSpace name="Project tracking template">
+        <wikiSpace name="Project tracking template: with a colon">
           <wikiDocument name="WebHome">
             <wikiDocumentLocale>
               <p>
@@ -361,7 +361,7 @@ Type your task here. Use "@" to assign a user and "~/~/" to select a due date.
                     </entry>
                     <entry>
                       <string>title</string>
-                      <string>Project tracking template</string>
+                      <string>Project tracking template: with a colon</string>
                     </entry>
                     <entry>
                       <string>content</string>
@@ -384,7 +384,7 @@ Type your task here. Use "@" to assign a user and "~/~/" to select a due date.
             </wikiDocumentLocale>
           </wikiDocument>
         </wikiSpace>
-        <wikiDocument name="Project tracking template Template Provider">
+        <wikiDocument name="Project tracking template: with a colon Template Provider">
           <p>
             <parameters>
               <entry>
@@ -403,8 +403,8 @@ Type your task here. Use "@" to assign a user and "~/~/" to select a due date.
               </parameters>
             </p>
             <wikiObjectProperty name="description" value=""/>
-            <wikiObjectProperty name="name" value="Project tracking template"/>
-            <wikiObjectProperty name="template" value="Composed.Root.TestSpace.Templates.Project tracking template.WebHome"/>
+            <wikiObjectProperty name="name" value="Project tracking template: with a colon"/>
+            <wikiObjectProperty name="template" value="Composed.Root.TestSpace.Templates.Project tracking template\: with a colon.WebHome"/>
             <wikiObjectProperty name="visibilityRestrictions" value="Composed.Root.TestSpace"/>
           </wikiObject>
         </wikiDocument>

@@ -77,7 +77,7 @@
 <object class="PageTemplate" package="com.atlassian.confluence.pages.templates">
 <id name="id">1275166721</id>
 <property name="hibernateVersion">2</property>
-<property name="name"><![CDATA[Project tracking template]]></property>
+<property name="name"><![CDATA[Project tracking template: with a colon]]></property>
 <property name="description"/><property name="pluginKey"/><property name="moduleKey"/><property name="referencingPluginKey"/><property name="referencingModuleKey"/><property name="content"><![CDATA[<at:declarations /><p>Type something here. An attachment: <ri:attachment ri:filename="myfile.txt" /></p>]]></property>
 <property name="space" class="Space" package="com.atlassian.confluence.spaces"><id name="id">25657345</id>
 </property>

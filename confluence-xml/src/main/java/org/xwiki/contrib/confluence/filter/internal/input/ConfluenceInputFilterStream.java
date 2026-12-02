@@ -1342,9 +1342,12 @@ public class ConfluenceInputFilterStream
     private void sendTemplateProviderObject(ConfluenceFilter proxyFilter, String description, String name,
         String template, String templateSpaceName) throws FilterException
     {
-        String spaceRef = confluenceConverter.convertSpaceReference("");
-        String templateRef = spaceRef + '.' + templateSpaceName + '.' + template + ".WebHome";
-
+        EntityReference spaceRef = ((ConfluenceConverter) confluenceConverter).fromSpaceKey("");
+        String templateRef = localSerializer.serialize(
+            new EntityReference(WEB_HOME, EntityType.DOCUMENT,
+                new EntityReference(template, EntityType.SPACE,
+                        new EntityReference(templateSpaceName, EntityType.SPACE, spaceRef))));
+        String spaceRefStr = localSerializer.serialize(spaceRef);
         FilterEventParameters parameters = new FilterEventParameters();
         // Page report object
         parameters.put(WikiObjectFilter.PARAMETER_CLASS_REFERENCE, TEMPLATE_PROVIDER_CLASS);
@@ -1353,7 +1356,7 @@ public class ConfluenceInputFilterStream
             proxyFilter.onWikiObjectProperty(DESCRIPTION, description, FilterEventParameters.EMPTY);
             proxyFilter.onWikiObjectProperty(NAME, name, FilterEventParameters.EMPTY);
             proxyFilter.onWikiObjectProperty("template", templateRef, FilterEventParameters.EMPTY);
-            proxyFilter.onWikiObjectProperty("visibilityRestrictions", spaceRef, FilterEventParameters.EMPTY);
+            proxyFilter.onWikiObjectProperty("visibilityRestrictions", spaceRefStr, FilterEventParameters.EMPTY);
         } finally {
             proxyFilter.endWikiObject(TEMPLATE_PROVIDER_CLASS, parameters);
         }

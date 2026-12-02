@@ -299,7 +299,7 @@ Type your task here. Use "@" to assign a user and "~/~/" to select a due date.
         </wikiDocumentLocale>
       </wikiDocument>
     </wikiSpace>
-    <wikiSpace name="Project tracking template">
+    <wikiSpace name="Project tracking template: with a colon">
       <wikiDocument name="WebHome">
         <wikiDocumentLocale>
           <p>
@@ -335,7 +335,7 @@ Type your task here. Use "@" to assign a user and "~/~/" to select a due date.
                 </entry>
                 <entry>
                   <string>title</string>
-                  <string>Project tracking template</string>
+                  <string>Project tracking template: with a colon</string>
                 </entry>
                 <entry>
                   <string>content</string>
