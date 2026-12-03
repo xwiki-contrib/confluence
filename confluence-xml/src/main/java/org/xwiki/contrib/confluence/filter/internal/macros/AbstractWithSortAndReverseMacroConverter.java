@@ -30,11 +30,6 @@ abstract class AbstractWithSortAndReverseMacroConverter extends AbstractMacroCon
     private static final String REVERSE = "reverse";
     private static final String SORT_AND_REVERSE = "sortAndReverse";
 
-    void handleSortParameter(Map<String, String> confluenceParameters, Map<String, String> parameters)
-    {
-        handleSortParameter(confluenceParameters, parameters, "sortDocumentsBy");
-    }
-
     void handleSortParameter(Map<String, String> confluenceParameters, Map<String, String> parameters,
         String xwikiSortParameter)
     {

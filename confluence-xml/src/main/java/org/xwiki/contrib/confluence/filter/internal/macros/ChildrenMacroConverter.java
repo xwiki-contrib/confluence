@@ -56,13 +56,6 @@ public class ChildrenMacroConverter extends AbstractWithSortAndReverseMacroConve
         return InlineSupport.NO;
     }
 
-    private void markUnhandledIfSet(Map<String, String> confluenceParameters, String name)
-    {
-        if (StringUtils.isNotEmpty(confluenceParameters.get(name))) {
-            markUnhandledParameterValue(confluenceParameters, name);
-        }
-    }
-
     private static boolean shouldConvertToDocumentTree(Map<String, String> confluenceParameters)
     {
         String first = getFirst(confluenceParameters);
@@ -115,14 +108,8 @@ public class ChildrenMacroConverter extends AbstractWithSortAndReverseMacroConve
             markUnhandledParameterValue(confluenceParameters, ALL_CHILDREN);
         }
 
-        // The children macro only reads "sort", while the documentTree macro reads "sortDocumentsBy".
         handleSortParameter(confluenceParameters, parameters,
             shouldConvertToDocumentTree(confluenceParameters) ? "sortDocumentsBy" : "sort");
-
-        // Refined's ui-children and ui-children-cards options that have no XWiki equivalent
-        markUnhandledIfSet(confluenceParameters, "columns");
-        markUnhandledIfSet(confluenceParameters, "display");
-        markUnhandledIfSet(confluenceParameters, "excludeAvatars");
         return parameters;
     }
 }
