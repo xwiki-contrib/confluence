@@ -89,7 +89,7 @@ public class PagetreeMacroConverter extends AbstractWithSortAndReverseMacroConve
 
         Map<String, String> parameters = new TreeMap<>();
         parameters.put(ROOT, "document:" + root);
-        handleSortParameter(confluenceParameters, parameters);
+        handleSortParameter(confluenceParameters, parameters, "sortDocumentsBy");
 
         return parameters;
     }

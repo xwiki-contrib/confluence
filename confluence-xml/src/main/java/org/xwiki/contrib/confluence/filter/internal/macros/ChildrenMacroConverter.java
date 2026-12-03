@@ -24,18 +24,16 @@ import org.xwiki.component.annotation.Component;
 import org.xwiki.contrib.confluence.filter.ConfluenceFilterReferenceConverter;
 
 import javax.inject.Inject;
-import javax.inject.Named;
 import javax.inject.Singleton;
 import java.util.HashMap;
 import java.util.Map;
 
 /**
- * Children Macro converter.
+ * Converts the Confluence children macro and Refined's ui-children and ui-children-cards macros.
  * @since 6.62.0
  * @version $Id$
  */
-@Component
-@Named("children")
+@Component(hints = { "children", "ui-children", "ui-children-cards" })
 @Singleton
 public class ChildrenMacroConverter extends AbstractWithSortAndReverseMacroConverter
 {
@@ -110,7 +108,8 @@ public class ChildrenMacroConverter extends AbstractWithSortAndReverseMacroConve
             markUnhandledParameterValue(confluenceParameters, ALL_CHILDREN);
         }
 
-        handleSortParameter(confluenceParameters, parameters);
+        handleSortParameter(confluenceParameters, parameters,
+            shouldConvertToDocumentTree(confluenceParameters) ? "sortDocumentsBy" : "sort");
         return parameters;
     }
 }
