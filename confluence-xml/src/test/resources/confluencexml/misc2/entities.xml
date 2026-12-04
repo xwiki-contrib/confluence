@@ -136,6 +136,41 @@ project starts 2022-06-01
     <p>Hello</p>
   </ac:rich-text-body>
 </ac:structured-macro>
+<ac:structured-macro ac:name="ui-text-box" ac:schema-version="1" ac:macro-id="4c5f289a-fb51-442c-b43a-532f7f94994c">
+  <ac:parameter ac:name="type">info</ac:parameter>
+  <ac:parameter ac:name="size">medium</ac:parameter>
+  <ac:rich-text-body>
+    <p>Hello</p>
+  </ac:rich-text-body>
+</ac:structured-macro>
+<ac:structured-macro ac:name="ui-text-box" ac:schema-version="1" ac:macro-id="4c5f289a-fb51-442c-b43a-532f7f94994c">
+  <ac:parameter ac:name="type">note</ac:parameter>
+  <ac:parameter ac:name="size">medium</ac:parameter>
+  <ac:rich-text-body>
+    <p>Hello</p>
+  </ac:rich-text-body>
+</ac:structured-macro>
+<ac:structured-macro ac:name="ui-text-box" ac:schema-version="1" ac:macro-id="4c5f289a-fb51-442c-b43a-532f7f94994c">
+  <ac:parameter ac:name="type">tip</ac:parameter>
+  <ac:parameter ac:name="size">medium</ac:parameter>
+  <ac:rich-text-body>
+    <p>Hello</p>
+  </ac:rich-text-body>
+</ac:structured-macro>
+<ac:structured-macro ac:name="ui-text-box" ac:schema-version="1" ac:macro-id="4c5f289a-fb51-442c-b43a-532f7f94994c">
+  <ac:parameter ac:name="type">warning</ac:parameter>
+  <ac:parameter ac:name="size">medium</ac:parameter>
+  <ac:rich-text-body>
+    <p>Hello</p>
+  </ac:rich-text-body>
+</ac:structured-macro>
+<ac:structured-macro ac:name="ui-text-box" ac:schema-version="1" ac:macro-id="4c5f289a-fb51-442c-b43a-532f7f94994c">
+  <ac:parameter ac:name="type">unknown</ac:parameter>
+  <ac:parameter ac:name="size">medium</ac:parameter>
+  <ac:rich-text-body>
+    <p>Hello</p>
+  </ac:rich-text-body>
+</ac:structured-macro>
 <ac:structured-macro ac:name="tip">
   <ac:parameter ac:name="title">My title</ac:parameter>
   <ac:rich-text-body>

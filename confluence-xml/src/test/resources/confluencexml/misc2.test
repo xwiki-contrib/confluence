@@ -154,6 +154,26 @@ project starts 2022-06-01
 Hello
 {{/box}}
 
+{{info}}
+Hello
+{{/info}}
+
+{{warning}}
+Hello
+{{/warning}}
+
+{{success}}
+Hello
+{{/success}}
+
+{{error}}
+Hello
+{{/error}}
+
+{{box}}
+Hello
+{{/box}}
+
 {{info title="My title"}}
 Hello tip
 {{/info}}

@@ -25,6 +25,8 @@ import java.util.Map;
 import javax.inject.Named;
 import javax.inject.Singleton;
 
+import org.apache.commons.lang3.StringUtils;
+
 import org.xwiki.component.annotation.Component;
 import org.xwiki.contrib.confluence.filter.AbstractMacroConverter;
 
@@ -39,10 +41,23 @@ import org.xwiki.contrib.confluence.filter.AbstractMacroConverter;
 @Named("ui-text-box")
 public class UITextBoxMacroConverter extends AbstractMacroConverter
 {
+    private static final String TYPE = "type";
+    private static final String INFO = "info";
+    private static final String WARNING = "warning";
+
     @Override
     public String toXWikiId(String confluenceId, Map<String, String> confluenceParameters, String confluenceContent,
         boolean inline)
     {
+        switch (StringUtils.defaultString(confluenceParameters.get(TYPE))) {
+            case INFO:      return INFO;
+            case "note":    return WARNING;
+            case "tip":     return "success";
+            case WARNING: return "error";
+            case "": break;
+            default:
+                markUnhandledParameterValue(confluenceParameters, TYPE);
+        }
         return "box";
     }
 
