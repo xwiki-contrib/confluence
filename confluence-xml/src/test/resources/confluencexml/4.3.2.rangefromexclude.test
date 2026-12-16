@@ -2968,4 +2968,5 @@ content
 .configuration.groupsEnabled=false
 .configuration.attachmentsEnabled=false
 .configuration.tagsEnabled=false
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

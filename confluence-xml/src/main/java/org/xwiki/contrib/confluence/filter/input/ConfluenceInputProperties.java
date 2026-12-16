@@ -321,6 +321,11 @@ public class ConfluenceInputProperties extends DefaultFilterStreamProperties
         OverwriteProtectionMode.NONCONFLUENCE;
 
     /**
+     * @see #isSetPermissionImportEnabled()
+     */
+    private boolean setPermissionImportEnabled;
+
+    /**
      * @return The source to load the wiki from
      */
     @PropertyName("The source")
@@ -933,6 +938,27 @@ public class ConfluenceInputProperties extends DefaultFilterStreamProperties
     public void setRightsEnabled(boolean rightsEnabled)
     {
         this.rightsEnabled = rightsEnabled;
+    }
+
+    /**
+     * @return if true, import the permissions to set permissions as ADMIN rights
+     * @since 9.24.0
+     */
+    @PropertyName("Import set permission permissions as ADMIN")
+    @PropertyDescription("Import the permissions to set permissions as ADMIN rights. "
+        + "If disabled, these permissions are ignored.")
+    public boolean isSetPermissionImportEnabled()
+    {
+        return this.setPermissionImportEnabled;
+    }
+
+    /**
+     * @param setPermissionImportEnabled if true, import the set permission rights found in the confluence package
+     * @since 9.24.0
+     */
+    public void setSetPermissionImportEnabled(boolean setPermissionImportEnabled)
+    {
+        this.setPermissionImportEnabled = setPermissionImportEnabled;
     }
 
     /**

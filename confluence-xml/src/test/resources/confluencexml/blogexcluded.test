@@ -765,4 +765,5 @@
 .configuration.source=blogs
 .configuration.root=sub:Composed.Root
 .configuration.excludedPages=2616164357
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

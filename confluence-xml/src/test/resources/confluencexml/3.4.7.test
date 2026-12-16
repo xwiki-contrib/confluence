@@ -283,4 +283,5 @@ h6. Navigate space
 .input|confluence+xml
 .configuration.storeConfluenceDetailsEnabled=false
 .configuration.source=3.4.7.zip
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

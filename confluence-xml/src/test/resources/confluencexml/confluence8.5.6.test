@@ -564,4 +564,5 @@
 .input|confluence+xml
 .configuration.storeConfluenceDetailsEnabled=false
 .configuration.source=confluence8.5.6
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

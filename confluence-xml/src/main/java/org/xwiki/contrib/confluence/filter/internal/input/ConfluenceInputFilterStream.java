@@ -1110,6 +1110,12 @@ public class ConfluenceInputFilterStream
         }
 
         if (type != null) {
+            if (!properties.isSetPermissionImportEnabled() &&
+                (type == SpacePermissionType.SETPAGEPERMISSIONS || type == SpacePermissionType.SETSPACEPERMISSIONS)
+            ) {
+                return;
+            }
+
             Right[] rights = type.toXWikiRights();
             if (rights == null) {
                 this.logger.warn("Unknown permission type for space permission id [{}].", spacePermissionId);

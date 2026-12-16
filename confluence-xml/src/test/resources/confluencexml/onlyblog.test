@@ -888,4 +888,5 @@ Content of the blog post
 .configuration.storeConfluenceDetailsEnabled=false
 .configuration.source=blogs
 .configuration.nonBlogContentEnabled=false
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

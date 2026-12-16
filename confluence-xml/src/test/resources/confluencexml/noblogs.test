@@ -556,4 +556,5 @@
 .configuration.storeConfluenceDetailsEnabled=false
 .configuration.source=blogs
 .configuration.blogsEnabled=false
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

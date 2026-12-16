@@ -894,4 +894,5 @@ Content of the blog post
 .configuration.storeConfluenceDetailsEnabled=false
 .configuration.source=blogs
 .configuration.root=sub:Composed.Root
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

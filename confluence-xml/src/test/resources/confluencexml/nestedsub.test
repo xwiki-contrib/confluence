@@ -1409,4 +1409,5 @@ It includes Under Page A:
 .configuration.source=nested
 .configuration.confluenceInstanceType=cloud
 .configuration.pageOrderEnabled=false
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

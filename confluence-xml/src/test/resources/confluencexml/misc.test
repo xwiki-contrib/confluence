@@ -376,4 +376,5 @@ in //ex//cerpt
 .input|confluence+xml
 .configuration.storeConfluenceDetailsEnabled=false
 .configuration.source=misc.xml.zip
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

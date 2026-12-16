@@ -397,4 +397,5 @@ To help you on your way, we've inserted some of our favourite macros on this hom
 .configuration.attachmentsEnabled=false
 .configuration.maxPageCount=2
 .configuration.source=4.3.2.xml.zip
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

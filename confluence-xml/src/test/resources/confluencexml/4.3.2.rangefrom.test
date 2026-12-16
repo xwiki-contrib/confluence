@@ -2969,4 +2969,5 @@ content
 .configuration.attachmentsEnabled=false
 .configuration.tagsEnabled=false
 .configuration.confluenceInstanceType=cloud
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

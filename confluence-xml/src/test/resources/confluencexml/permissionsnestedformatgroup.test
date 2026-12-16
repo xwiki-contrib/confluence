@@ -4333,4 +4333,5 @@
 .configuration.contentsEnabled=false
 .configuration.historyEnabled=false
 .configuration.templateSpaceName=
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

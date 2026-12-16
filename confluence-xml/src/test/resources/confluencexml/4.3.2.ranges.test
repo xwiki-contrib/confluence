@@ -2970,4 +2970,5 @@ content
 .configuration.tagsEnabled=false
 .configuration.generateTitleAnchors=false
 .configuration.confluenceInstanceType=server
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

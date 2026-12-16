@@ -1776,4 +1776,5 @@ Confluence will send the person an email message about this page. Shared!
 .configuration.source=5.9.zip
 .configuration.storeConfluenceDetailsEnabled=false
 .configuration.confluenceInstanceType=cloud
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------

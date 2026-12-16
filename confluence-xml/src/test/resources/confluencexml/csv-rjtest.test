@@ -7632,4 +7632,5 @@ In this sentence, there are two annotations that are nested and some words after
 .input|confluence+xml
 .configuration.storeConfluenceDetailsEnabled=false
 .configuration.source=csv-RJTest.zip
+.configuration.setPermissionImportEnabled=true
 .#------------------------------------------------------------------------------
