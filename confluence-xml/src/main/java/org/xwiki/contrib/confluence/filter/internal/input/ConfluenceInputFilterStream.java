@@ -1110,8 +1110,8 @@ public class ConfluenceInputFilterStream
         }
 
         if (type != null) {
-            if (!properties.isSetPermissionImportEnabled() &&
-                (type == SpacePermissionType.SETPAGEPERMISSIONS || type == SpacePermissionType.SETSPACEPERMISSIONS)
+            if (!properties.isSetPermissionImportEnabled()
+                && (type == SpacePermissionType.SETPAGEPERMISSIONS || type == SpacePermissionType.SETSPACEPERMISSIONS)
             ) {
                 return;
             }

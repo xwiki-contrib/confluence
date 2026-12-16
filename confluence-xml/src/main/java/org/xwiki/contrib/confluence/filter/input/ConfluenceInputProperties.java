@@ -942,7 +942,7 @@ public class ConfluenceInputProperties extends DefaultFilterStreamProperties
 
     /**
      * @return if true, import the permissions to set permissions as ADMIN rights
-     * @since 9.24.0
+     * @since 9.98.0
      */
     @PropertyName("Import set permission permissions as ADMIN")
     @PropertyDescription("Import the permissions to set permissions as ADMIN rights. "
@@ -953,8 +953,8 @@ public class ConfluenceInputProperties extends DefaultFilterStreamProperties
     }
 
     /**
-     * @param setPermissionImportEnabled if true, import the set permission rights found in the confluence package
-     * @since 9.24.0
+     * @param setPermissionImportEnabled if true, import the permissions to set permission as ADMIN rights
+     * @since 9.98.0
      */
     public void setSetPermissionImportEnabled(boolean setPermissionImportEnabled)
     {
